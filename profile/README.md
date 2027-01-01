@@ -99,6 +99,24 @@ Consequential actions never hide behind silent defaults or opaque prompts:
 
 ---
 
+## Quick Install (`v0.1.0`)
+
+```bash
+# Scaffold a zero-middleware Muabase app in one command
+npm create muabase my-app -- --template rental
+
+# Or install the CLI, SDK, and MCP server directly
+npm install -g @muabase/cli
+npm install @muabase/sdk
+npx -y @muabase/mcp
+
+# Or use the hermetic Verifiable Core crates directly in Rust / TypeScript
+cargo add veripack veritrie verivm
+npm install @nfoldx/veripack
+```
+
+---
+
 ## Deep Dives
 
 - **Architectural convictions & trade-offs:** [`muabase/OPINIONS.md`](https://github.com/nfoldx/muabase/blob/main/OPINIONS.md)
